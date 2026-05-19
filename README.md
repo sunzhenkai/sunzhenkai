@@ -3,9 +3,10 @@
 sunzhenkai/sunzhenkai is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 You can click the Preview link to take a look at your changes.
 --->
+- [wii.pub](https://wii.pub)
 - [solo studio](https://solo.wii.pub)
 - [blog](https://blog.wii.pub)
-- [notes](https://github.com/sunzhenkai/notes) / [wii.pub](https://wii.pub)
+- [notes](https://github.com/sunzhenkai/notes)
 - [talking ground](https://github.com/sunzhenkai/talking-ground) / [wii.wiki](https://wii.wiki/)
 - [data science docker compose](https://github.com/sunzhenkai/containers/tree/master/datascience)
 - [vcpkg registry](https://github.com/sunzhenkai/vcpkg-base)
